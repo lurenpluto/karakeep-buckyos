@@ -23,6 +23,8 @@
 
 任务成功与运行未就绪继续作为 [#975](https://github.com/buckyos/buckyos/issues/975) 的设计讨论证据：现有安装完成语义是配置发布成功，不能单凭此现象宣布它违反了现有契约。该实验使用此前的本地构建，后续必须在负责人确认的正式版本重新验收。
 
+本轮补充的 [#955 评论](https://github.com/buckyos/buckyos/issues/955#issuecomment-8129685175) 与 [#975 评论](https://github.com/buckyos/buckyos/issues/975#issuecomment-8129693468) 已发布并回读，详见 [提交记录](ISSUE-DRAFTS.md)。
+
 ## 本地入口与能力
 
 - Lite：`http://127.0.0.1:18482`。账号只在 `.local/lite/credentials.json`，权限 600，不要发送或提交该文件。

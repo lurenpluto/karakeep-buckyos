@@ -34,3 +34,18 @@
 - Docker internal 网络入口、browser-use 工具兼容、测试等待器/资源采样器问题继续按实验环境或自有工具记录，不另建平台 issue。
 
 后续先由负责人讨论接口和版本安排，再按正式发布能力验收。204 与既有应用保持原状。issue 提交时未执行 commit/push；后续本地 Git 归档见 README，已发表原文与回执保持原样。
+
+## Lite 冷装证据补充（2026-12-28）
+
+本轮按授权提交并推送 Lite 适配、测试和记录，代码快照为 [3221792](https://github.com/lurenpluto/karakeep-buckyos/commit/32217929c637d2622ae76f7378518ca5b1c44ced)。回查既有讨论后，只补充本轮冷装有新增证据的两条，没有新建 issue 或修改原正文。
+
+| Issue | 已发布评论 | 本轮增量 |
+|---|---|---|
+| #955 | [冷装复现](https://github.com/buckyos/buckyos/issues/955#issuecomment-8129685175) | 另一个容器应用的独立空 Docker 库、嵌套 OCI index 链、缺 config 错误和零运行容器；无预载绕行 |
+| #975 | [安装与运行对照](https://github.com/buckyos/buckyos/issues/975#issuecomment-8129693468) | 同部署的任务 Succeeded / 配置已发布与 deploy_failed / NOT_READY / 网关 500 对照；维持既有安装完成合同，仍待设计审核 |
+
+评论链接均指向已推送的固定源码/证据快照；平台构建为旧的本地实验构建，未宣称正式版验收。#958 的应用侧初始化和 #982 的业务恢复进展保留在 LITE.md 与 PLATFORM-ISSUES.md，本轮未增加评论。
+
+[评论 #955 原文](evidence/20261228-lite-issue-updates/comment-955.md)、[评论 #975 原文](evidence/20261228-lite-issue-updates/comment-975.md)、[提交回执与正文 SHA-256](evidence/20261228-lite-issue-updates/submission.json)。两条均通过连接器逐字回读一致；连接器写入返回 403 后，使用已登录的 GitHub CLI 提交，没有重复评论。
+
+本轮仅运行离线配置/生命周期错误分支测试、脚本语法、文档链接和秘密值检查；没有重跑业务服务、重新构建 PIKG 或访问 204。后续等负责人审核和平台正式版本，再执行空库冷装、初始化、网关与生命周期验收。

@@ -72,7 +72,7 @@
 
 本轮提交为 BKO-KK-001 → #981、BKO-KK-003 → #982（正文关联 #975）、BKO-KK-002 → #958 评论。#955/#980、BKO-KK-004 和其他环境/工具观察继续保留，暂不提单或评论。所有平台实现保持待审核。
 
-## 2026-12-28 Lite 增量（本地保留，未再次提交评论）
+## 2026-12-28 Lite 增量与后续提交
 
 详见 [Lite 验收](LITE.md) 和 [机器回执](evidence/20261228-lite-validation.json)。
 
@@ -82,4 +82,4 @@
 - **#982：功能健康证据补充。** s6 默认丢弃空 OCR_LANGS 导致离线模型下载和 worker 异常退出，而 Web 探针仍 200。应用侧用已有 S6_KEEP_ENV=1 修复，新增 PNG 处理成功；独立恢复的新抓取也成功。此项不需要新增平台改造或重复 issue。
 - **上游/适配观察。** 无 Meili 的搜索 API 返回 500；作为 0.36.0 Lite 边界记录。初始化最初误从 whoami 读 role、BNS App 使用 did:web owner、隔离 root 漏模板/服务等均为本轮脚本/准备问题，已修正，不冒充平台缺陷。
 
-#955、#975、#958 本轮只读回查仍 open；没有新增 issue、评论或平台代码改动。保持“负责人审核 → 正式版本 → 同包、空镜像库重验”的下一步顺序，204 继续不动。
+本轮回查既有讨论后，已向 [#955](https://github.com/buckyos/buckyos/issues/955#issuecomment-8129685175) 和 [#975](https://github.com/buckyos/buckyos/issues/975#issuecomment-8129693468) 补充上述冷装证据，并逐字回读；记录见 [ISSUE-DRAFTS.md](ISSUE-DRAFTS.md)。没有新建 issue 或修改平台代码；#958/#982 的 Lite 进展继续保留在本仓库。保持“负责人审核 → 正式版本 → 同包、空镜像库重验”的下一步顺序，204 继续不动。

@@ -18,6 +18,7 @@ Karakeep 上游也使用 GNU AGPL v3；BuckyOS 的 Cargo workspace 明确声明 
 - 账号及随机密码：本目录 `.local/credentials.json`，权限 600；实例密钥在 `.local/main.env`。不要把这些文件提交或贴到 issue。
 - 业务数据：`.local/main/app-data/`；搜索数据：`.local/main/meili-data/`。
 - 恢复验证使用另一套 `.local/restore/` 与端口 18481，完成后停止；保留数据用于复核。
+- Lite 冷装的 [#955 复现](https://github.com/buckyos/buckyos/issues/955#issuecomment-8129685175) 和 [#975 状态对照](https://github.com/buckyos/buckyos/issues/975#issuecomment-8129693468) 已补充，代码与证据快照已推送；正式版本验收继续等待。
 - 已提交平台讨论 [#981](https://github.com/buckyos/buckyos/issues/981)、[#982](https://github.com/buckyos/buckyos/issues/982)，并[补充 #958](https://github.com/buckyos/buckyos/issues/958#issuecomment-8127781712)；实现仍待审核。
 
 ## 文件入口

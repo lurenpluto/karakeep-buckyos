@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-28",
+  "repository": "buckyos/buckyos",
+  "code_commit": "32217929c637d2622ae76f7378518ca5b1c44ced",
+  "code_commit_url": "https://github.com/lurenpluto/karakeep-buckyos/commit/32217929c637d2622ae76f7378518ca5b1c44ced",
+  "method": "GitHub CLI after connector returned 403; exact readback via GitHub connector",
+  "comments": [
+    {
+      "issue": 955,
+      "id": 8129685175,
+      "url": "https://github.com/buckyos/buckyos/issues/955#issuecomment-8129685175",
+      "created_at": "2026-12-27T20:25:18Z",
+      "author": "lurenpluto",
+      "body_file": "comment-955.md",
+      "body_sha256": "3d6e60756e212a785c8056aabe426a32f74462fa46a8572f1d714da207d2e8b5",
+      "body_readback_matches": true
+    },
+    {
+      "issue": 975,
+      "id": 8129693468,
+      "url": "https://github.com/buckyos/buckyos/issues/975#issuecomment-8129693468",
+      "created_at": "2026-12-27T20:25:44Z",
+      "author": "lurenpluto",
+      "body_file": "comment-975.md",
+      "body_sha256": "3f90968bf70d09a77986551ce2978c07d28730a641e35285990aeadf94b27d03",
+      "body_readback_matches": true
+    }
+  ],
+  "new_issues": [],
+  "issue_bodies_changed": false,
+  "platform_changes": false,
+  "remote_ood_access": false,
+  "service_operations_this_turn": false,
+  "deferred": {
+    "958": "Application-side initialization progress recorded in repo; platform path not reached",
+    "982": "Lite functional health and restore evidence recorded in repo; no additional cold-install evidence of runtime health"
+  },
+  "next_gate": "Reviewed and published platform support, then clean standard PIKG cold install and lifecycle validation"
+}
