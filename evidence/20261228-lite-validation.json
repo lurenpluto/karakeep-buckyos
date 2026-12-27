@@ -1,0 +1,307 @@
+{
+  "at": "2026-12-27T20:16:37.559408+00:00",
+  "scope": "local Linux amd64 only; no 204 connection; no platform edits",
+  "versions": {
+    "karakeep": "0.36.0",
+    "app": "0.1.0",
+    "cli_sdk": "0.7.235",
+    "docker": "29.9.2",
+    "platform": "prior local 0.7.1 isolated build based on a99e27235 plus native prototype; not a release acceptance"
+  },
+  "initialization": {
+    "missing_config_exit": 78,
+    "bootstrap_port_unpublished": true,
+    "paused_after_account_then_resumed": true,
+    "rerun_login_without_signup": true,
+    "account_counts": {
+      "lite": {
+        "users": 1,
+        "admins": 1
+      },
+      "lite-restore": {
+        "users": 1,
+        "admins": 1
+      }
+    },
+    "private_file_mode": "0600",
+    "registration_rejected_http": 403
+  },
+  "functional": [
+    {
+      "at": "2026-12-27T20:02:19.440239+00:00",
+      "instance": "lite",
+      "test": "seed",
+      "label": "functional",
+      "result": "pass",
+      "seed_bookmarks": 5,
+      "list": true,
+      "tag": true
+    },
+    {
+      "at": "2026-12-27T20:05:04.133465+00:00",
+      "instance": "lite",
+      "test": "verify",
+      "label": "after-s6-env-fix",
+      "result": "pass",
+      "objects": {
+        "static": {
+          "basic_fetch": true,
+          "javascript_rendered": false,
+          "screenshot": false
+        },
+        "dynamic": {
+          "basic_fetch": true,
+          "javascript_rendered": false,
+          "screenshot": false
+        },
+        "image": {
+          "bytes": 252,
+          "sha256_match": true
+        },
+        "pdf": {
+          "bytes": 667,
+          "sha256_match": true
+        }
+      },
+      "two_fresh_sessions_bidirectional": true,
+      "list_preserved": true,
+      "anonymous_rejected": true,
+      "registration_closed": true,
+      "search_disabled": true,
+      "unavailable_search_http": 500
+    },
+    {
+      "at": "2026-12-27T20:06:27.101301+00:00",
+      "instance": "lite",
+      "test": "verify",
+      "label": "restart",
+      "result": "pass",
+      "objects": {
+        "static": {
+          "basic_fetch": true,
+          "javascript_rendered": false,
+          "screenshot": false
+        },
+        "dynamic": {
+          "basic_fetch": true,
+          "javascript_rendered": false,
+          "screenshot": false
+        },
+        "image": {
+          "bytes": 252,
+          "sha256_match": true
+        },
+        "pdf": {
+          "bytes": 667,
+          "sha256_match": true
+        }
+      },
+      "two_fresh_sessions_bidirectional": true,
+      "list_preserved": true,
+      "anonymous_rejected": true,
+      "registration_closed": true,
+      "search_disabled": true,
+      "unavailable_search_http": 500
+    },
+    {
+      "at": "2026-12-27T20:07:05.371891+00:00",
+      "instance": "lite-restore",
+      "test": "verify",
+      "label": "independent-restore",
+      "result": "pass",
+      "objects": {
+        "static": {
+          "basic_fetch": true,
+          "javascript_rendered": false,
+          "screenshot": false
+        },
+        "dynamic": {
+          "basic_fetch": true,
+          "javascript_rendered": false,
+          "screenshot": false
+        },
+        "image": {
+          "bytes": 252,
+          "sha256_match": true
+        },
+        "pdf": {
+          "bytes": 667,
+          "sha256_match": true
+        }
+      },
+      "two_fresh_sessions_bidirectional": true,
+      "list_preserved": true,
+      "anonymous_rejected": true,
+      "registration_closed": true,
+      "search_disabled": true,
+      "unavailable_search_http": 500
+    },
+    {
+      "at": "2026-12-27T20:07:07.635658+00:00",
+      "instance": "lite-restore",
+      "test": "restored-work",
+      "label": "functional",
+      "result": "pass",
+      "new_restored_crawl_seconds": 2.125,
+      "source_unchanged": true
+    }
+  ],
+  "backup": {
+    "version": 1,
+    "image": "local/buckyos-karakeep-lite:0.1.0-amd64",
+    "sha256": "ca84d3e3bc4f2ba702e4e1f5cd287cfab891cf240ea0a8c2f3a9c50a7daa99d4",
+    "bytes": 737280,
+    "writers_stopped": true,
+    "scope": [
+      "SQLite",
+      "queue",
+      "assets",
+      "instance-secret-and-origin"
+    ]
+  },
+  "restore_integrity": {
+    "db.db": "ok",
+    "queue.db": "ok",
+    "secret_preserved": true,
+    "origin_independent": true,
+    "backup_sha256": "ca84d3e3bc4f2ba702e4e1f5cd287cfab891cf240ea0a8c2f3a9c50a7daa99d4"
+  },
+  "resources": {
+    "samples": 6,
+    "phase": "idle",
+    "memory_mib_median": 181.4,
+    "memory_mib_max": 182.5,
+    "cpu_percent_max": 0.32,
+    "measurement": "Docker working-set samples; one web container only; not peak load or a minimum system requirement"
+  },
+  "pikg": {
+    "did": "did:bns:karakeep-lite.lab",
+    "version": "0.1.0",
+    "type": "dapp",
+    "packages": [
+      "amd64_docker_image"
+    ],
+    "appDoc": "appdoc:b98353806c65afac3a46e8c75192fd11427db7de45e65a1d2c858f5271413845",
+    "digest": "sha256:d2463c7b4e31310a105b7ad8591f38aa242af77d483a3369850511d24a05afc9",
+    "bytes": 488984412,
+    "authorSignature": "not-present",
+    "permissions": []
+  },
+  "cold_install": {
+    "before": {
+      "ID": "ef9a8b4f-7465-45bc-957a-2b5555a4c083",
+      "Containers": 0,
+      "Images": 0,
+      "Driver": "overlayfs",
+      "ServerVersion": "29.9.2"
+    },
+    "after": {
+      "ID": "ef9a8b4f-7465-45bc-957a-2b5555a4c083",
+      "Images": 0,
+      "Containers": 0,
+      "ServerVersion": "29.9.2",
+      "gateway_http": "500",
+      "curl_exit": 0
+    },
+    "task": {
+      "phase": "Terminal",
+      "outcome": "Succeeded"
+    },
+    "install_record_state": "installed",
+    "readiness": "NOT_READY",
+    "ready_instance_count": 0,
+    "deployment": {
+      "config_published": true,
+      "deployed": false,
+      "expected_instance_count": 1,
+      "healthy": false,
+      "identity": {
+        "app_doc_object_id": "appdoc:b98353806c65afac3a46e8c75192fd11427db7de45e65a1d2c858f5271413845",
+        "app_instance_id": "karakeep-lite.lab.bns.did@lab",
+        "pikg_digest": "d2463c7b4e31310a105b7ad8591f38aa242af77d483a3369850511d24a05afc9",
+        "spec_generation": 1,
+        "task_id": "t-e39341c2c3e34253872aa0e1e60a4d0a"
+      },
+      "nodes": [
+        {
+          "config_current": true,
+          "deployed": false,
+          "error": {
+            "code": "deploy_failed",
+            "message": "Execute cmd docker image layout error:parse /opt/buckyos/bin/pkgs/nightly-linux-amd64.amd64_docker_image.karakeep-lite.lab.bns.did/e90c37e017f01e6b5ec6f26e3b8f6588554f65a2e5c2e853496a59e9bafecc46.pkg/blobs/sha256/f18c8b76c6c5e28aafb319e0a47e45518385592b9f192180427aaaafa194a274 failed: missing field `config` at line 28 column 1"
+          },
+          "expires_at": 1798402572,
+          "health": "unhealthy",
+          "healthy": false,
+          "instance_state": "exited",
+          "node_id": "ood1",
+          "observed_at": 1798402482,
+          "report": "current",
+          "scheduled": true,
+          "state": "deploy_failed",
+          "target_state": "started"
+        }
+      ],
+      "ready_instance_count": 0,
+      "should_run": true,
+      "state": "deploy_failed"
+    },
+    "stop": {
+      "desired_state": "stopped",
+      "deployment_state": "stopped",
+      "ready_instance_count": 0
+    },
+    "standard_cold_install_passed": false,
+    "manual_image_load": false,
+    "blocked_issue": 955,
+    "runtime_initialization_reached": false
+  },
+  "preserved": {
+    "preexisting_containers": 10,
+    "ids_images_start_times_unchanged": true,
+    "remote_204_untouched": true
+  },
+  "observations": [
+    {
+      "area": "application adapter",
+      "problem": "s6 envdir removed empty OCR_LANGS and worker attempted network model fetch",
+      "fix": "S6_KEEP_ENV=1; new image preprocessing succeeded"
+    },
+    {
+      "area": "upstream product",
+      "problem": "search without Meili returns HTTP 500 in 0.36.0",
+      "status": "documented limitation"
+    },
+    {
+      "area": "package metadata",
+      "problem": "BNS App DID with did:web owner rejected",
+      "fix": "use matching did:bns:lab in new candidate directory"
+    },
+    {
+      "area": "harness",
+      "problem": "missing named-store template / NFS binary, and host daemon config inherited",
+      "fix": "complete isolated rootfs; explicit empty daemon config"
+    }
+  ],
+  "platform_issue_mapping": {
+    "955": "cold OCI index reproduction",
+    "975": "configuration success vs deployment not-ready; design discussion, not a new bug contract",
+    "958": "app private bootstrap ready locally; platform owner flow not verified",
+    "982": "background functional health and restore evidence"
+  },
+  "binary_sha256": {
+    "node-daemon/node_daemon": "6de348fb028afda860734a9b48e8adf5210d1cda898ad6c321f623654841082e",
+    "scheduler/scheduler": "3799d06ca35f110c79961b1c03f6eff632ec01dc1dfde923ea1720f60c9c26db",
+    "control-panel/control_panel": "1365e1c9dd80ff970a17d49529eb99ffc3b6a884d8b0c40f5c94a3638609ab2f",
+    "cyfs-gateway/cyfs_gateway": "3e8359b6c18028cfbbcf4a7b83ea22dd1d7bcff257cc09bb5088b972cb2e41da"
+  },
+  "cleanup": {
+    "namespace_exited": true,
+    "restore_stopped": true,
+    "existing_containers_unchanged": true,
+    "local_http_health": {
+      "18480": 200,
+      "18482": 200
+    }
+  }
+}

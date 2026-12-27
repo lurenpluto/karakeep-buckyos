@@ -32,4 +32,8 @@ LICENSE 是未改写的 GNU AGPL v3 标准正文，保留 Free Software Foundati
 
 ## 后续分发时再核对
 
-目前是源码与实验记录归档，不是镜像或 PIKG 发行。今后若分发含上游二进制/镜像的安装包，需要保留适用的许可和声明，并按相应条款提供对应源码及必要构建材料；镜像摘要或一个普通 GitHub 首页链接本身不替代这些义务。若修改 AGPL 程序并向网络用户提供服务，还要按第 13 节为交互用户提供该修改版本的对应源码获取方式。范围以实际分发/运行内容及许可证为准，不能只提供本适配仓库源码就认为所有组件均已覆盖。[AGPL v3 第 6、13 节](https://spdx.org/licenses/AGPL-3.0-only.html)。
+目前是源码与实验记录归档；Lite PIKG 仅在私有本地目录构建和验证，没有对外分发。今后若分发含上游二进制/镜像的安装包，需要保留适用的许可和声明，并按相应条款提供对应源码及必要构建材料；镜像摘要或一个普通 GitHub 首页链接本身不替代这些义务。若修改 AGPL 程序并向网络用户提供服务，还要按第 13 节为交互用户提供该修改版本的对应源码获取方式。范围以实际分发/运行内容及许可证为准，不能只提供本适配仓库源码就认为所有组件均已覆盖。[AGPL v3 第 6、13 节](https://spdx.org/licenses/AGPL-3.0-only.html)。
+
+## Lite 适配增量
+
+`compose.lite.yaml` 沿用上游 [0.36.0 最小安装说明](https://github.com/karakeep-app/karakeep/blob/v0.36.0/docs/docs/02-installation/07-minimal-install.md) 的单业务容器配置思路。`container/` 为本项目新增入口，exec 上游 `/init`；`S6_KEEP_ENV` 属于镜像自带 s6 的配置，没有复制或修改业务源码。打包脚本复用同一维护者的 Vaultwarden BuckyOS 实验链路。原始镜像锁定 `evidence/20261228-image-lock.json` 中的 Karakeep 摘要；Lite 不引入新的模型或服务依赖。

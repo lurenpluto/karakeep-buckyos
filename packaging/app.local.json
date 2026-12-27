@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "did": "did:bns:karakeep-lite.lab",
+  "name": "karakeep-lite",
+  "version": "0.1.0",
+  "owner": "did:bns:lab",
+  "author": "did:bns:lab",
+  "show_name": "Karakeep Lite Lab",
+  "categories": [
+    "dapp"
+  ],
+  "permissions": [],
+  "selector_type": "single",
+  "service_config_tips": {
+    "service_endpoints": {
+      "www": {
+        "protocol": "http",
+        "inner_port": 3000,
+        "required": true,
+        "expose": {
+          "route": {
+            "type": "web"
+          },
+          "scope": "",
+          "allow_guest": true
+        }
+      }
+    }
+  }
+}

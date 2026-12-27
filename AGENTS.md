@@ -1,6 +1,6 @@
 # Karakeep BuckyOS 实验约定
 
-本项目是 Linux 本地隔离实验，尚未完成 PIKG/独立 Zone/HTTPS/SN/手机验收。先读 README.md、LOCAL-VALIDATION.md、PLATFORM-ISSUES.md；运行事实以脚本、回执和目标实例核对为准。
+本项目是 Linux 本地隔离实验：完整版与 Lite 应用回归已完成；Lite 标准 PIKG 隔离首装受 #955 阻断，HTTPS/SN/手机尚未验收。先读 README.md、LOCAL-VALIDATION.md、LITE.md、PLATFORM-ISSUES.md；运行事实以脚本、回执和目标实例核对为准。
 
 - scripts/ 放实验生命周期和资源采样工具；tests/test_client.py 是业务集成测试入口。fixtures/ 保留当前 Compose 的固定挂载路径，新增共享测试辅助放 tests/common/。
 - 只在已授权的实验目录、Compose project 和回环端口操作。main 与 restore 的数据/网络必须独立；禁止全局 docker stop/prune。204、现有 Vaultwarden 与 BuckyOS 平台原型不在默认操作范围。

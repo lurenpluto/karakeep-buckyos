@@ -16,8 +16,9 @@ ROOT = Path(__file__).resolve().parents[1]
 LOCAL = ROOT / ".local"
 
 class Client:
-    def __init__(self, port):
+    def __init__(self, port, credentials_path=None):
         self.base = f"http://127.0.0.1:{port}"
+        self.credentials_path = credentials_path or LOCAL / "credentials.json"
         self.jar = http.cookiejar.CookieJar()
         self.http = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(self.jar))
     def call(self, method, path, data=None, raw=None, content_type=None):
@@ -38,7 +39,7 @@ class Client:
             blob=e.read()
             raise RuntimeError(f"{method} {path}: HTTP {e.code} {blob[:400].decode(errors='replace')}") from None
     def login(self):
-        cred=json.loads((LOCAL/"credentials.json").read_text())
+        cred=json.loads(self.credentials_path.read_text())
         self.call("POST","/api/auth/sign-in/email",{"email":cred["email"],"password":cred["password"]})
         return self.call("GET","/api/v1/users/me")[1]
     def upload(self, path):

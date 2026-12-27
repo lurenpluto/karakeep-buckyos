@@ -1,8 +1,8 @@
 # Karakeep 接入 BuckyOS：本地实验
 
-2026-12-28，实验版本 `0.1.0-lab`。官方 Karakeep 0.36.0 + Chrome + Meilisearch 的本地完整参照已建立。运行结果见 [本地验收记录](LOCAL-VALIDATION.md)。本版本不是 PIKG，也未部署到 BuckyOS Zone。
+2026-12-28，实验版本 `0.1.0-lab`。官方 Karakeep 0.36.0 + Chrome + Meilisearch 的本地完整参照已建立。运行结果见 [本地验收记录](LOCAL-VALIDATION.md)。完整版继续作为参照；单容器 Lite 的应用适配、私有初始化与恢复已回归，并新增标准 PIKG 隔离实验，见 [Lite 运行说明](LITE.md)。所有结果仍是本地实验，未部署到 204。
 
-项目仓库：[lurenpluto/karakeep-buckyos](https://github.com/lurenpluto/karakeep-buckyos)。本轮在本地 `main` 初始化并提交，`origin` 关联该仓库；本次没有推送。
+项目仓库：[lurenpluto/karakeep-buckyos](https://github.com/lurenpluto/karakeep-buckyos)。默认分支为 `main`；源码、测试和脱敏记录在该仓库维护，私有实例数据与安装包保留在本地忽略目录。
 
 ## 许可证
 
@@ -22,9 +22,11 @@ Karakeep 上游也使用 GNU AGPL v3；BuckyOS 的 Cargo workspace 明确声明 
 
 ## 文件入口
 
-- [验收结果、资源开销、问题与边界](LOCAL-VALIDATION.md)
+- [完整版验收结果、资源开销、问题与边界](LOCAL-VALIDATION.md)
+- [Lite 私有配置、初始化、业务恢复与 PIKG](LITE.md)
 - [接入方案与后续阶段](INTEGRATION.md)
 - [平台问题与待讨论事项](PLATFORM-ISSUES.md)
+- [下一阶段：精简单容器、PIKG 与目标 OOD 验收](NEXT-STEPS.md)
 - [议题正文、提交编号与回读记录](ISSUE-DRAFTS.md)
 - [Compose 实验拓扑](compose.yaml)、[生命周期脚本](scripts/lab.py)、[业务回归脚本](tests/test_client.py)、[测试运行说明](tests/README.md)
 - [锁定镜像](evidence/20261228-image-lock.json)、[OCR 模型记录](evidence/20261228-ocr-model.json)、[预研来源](evidence/20261228-research.json)
@@ -82,4 +84,4 @@ backup 停止本实验 Web/workers、Chrome、Meili，确认写入者已退出�
 
 ## 下一阶段
 
-先审阅多组件交付与后台健康/备份的设计问题，再按平台正式接口制作 PIKG，在独立 Zone 做无预载镜像首装。HTTPS/SN、手机与扩展、跨 Zone 安装、Desktop 打开方式仍需后续实际测试。
+Lite 当前进展与限制见 [LITE.md](LITE.md)。完整多组件、owner 初始化和功能健康需求继续等待平台审核；204、HTTPS/SN、手机与扩展、跨 Zone 安装、Desktop 打开方式仍需后续实际测试。

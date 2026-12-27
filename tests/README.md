@@ -22,3 +22,9 @@ bootstrap、关闭注册、seed、batch、备份恢复的完整顺序见 [根 RE
 `fixtures/` 保留当前 Compose 挂载所用的固定位置，含合成网页服务器、PNG/PDF 和仅用于实验的回环代理。目录位置在本次归档中不变；新增可共享的测试辅助代码放在 `tests/common/`。文件摘要见 [manifest](../fixtures/manifest.json)。
 
 已完成的业务、重启、备份恢复和资源观测在 [LOCAL-VALIDATION.md](../LOCAL-VALIDATION.md)。`evidence/` 是经筛选的历史证据，日期和本地路径反映当时环境；新运行结果先写入被 Git 忽略的 `.local/`，核对和脱敏后再归档。已提交 issue 正文及其 SHA-256 不随文档整理改写。
+
+## Lite
+
+`test_lite.py` 复用原 Client 的可选凭据路径，使用独立端口 18482/18483 和 `.local/lite*` 回执；没有改完整版测试场景。命令见 [LITE.md](../LITE.md)。verify 会双向修改虚构笔记；restored-work 只在恢复副本创建新抓取并检查源实例没有该条目。搜索 500、无截图和无 JS 渲染按固定 0.36.0 的边界单独记录。
+
+`lite-config.test.mjs` 检查配置拒绝、权限/符号链接与初始化阶段。`test_lite_lifecycle.py` 检查并发锁及部分停止失败后的恢复分支。`zone_namespace.py` 是有副作用的 Linux 隔离实验入口，不属于默认单测；必须先准备私有 Zone root，并用 unshare 启动。

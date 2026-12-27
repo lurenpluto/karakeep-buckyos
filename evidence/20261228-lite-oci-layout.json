@@ -1,0 +1,48 @@
+{
+  "source_pikg_sha256": "sha256:d2463c7b4e31310a105b7ad8591f38aa242af77d483a3369850511d24a05afc9",
+  "scope": "Read from the preserved failed cold-install package; no new install or docker load",
+  "index": {
+    "schemaVersion": 2,
+    "mediaType": "application/vnd.oci.image.index.v1+json",
+    "manifests": [
+      {
+        "mediaType": "application/vnd.oci.image.index.v1+json",
+        "digest": "sha256:f18c8b76c6c5e28aafb319e0a47e45518385592b9f192180427aaaafa194a274",
+        "size": 856
+      }
+    ]
+  },
+  "referenced_index": {
+    "digest": "sha256:f18c8b76c6c5e28aafb319e0a47e45518385592b9f192180427aaaafa194a274",
+    "content": {
+      "schemaVersion": 2,
+      "mediaType": "application/vnd.oci.image.index.v1+json",
+      "manifests": [
+        {
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "digest": "sha256:a40d70a9ee69e30f85976322729c4c902a2c751ae6a9633e07e682fd4455ac8e",
+          "size": 4867,
+          "platform": {
+            "architecture": "amd64",
+            "os": "linux"
+          }
+        },
+        {
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "digest": "sha256:e9aca4beeef44833b6e2ec242939996a6d3a7be7ca2b1c3237f87195394d7ab7",
+          "size": 837,
+          "annotations": {
+            "vnd.docker.reference.digest": "sha256:a40d70a9ee69e30f85976322729c4c902a2c751ae6a9633e07e682fd4455ac8e",
+            "vnd.docker.reference.type": "attestation-manifest"
+          },
+          "platform": {
+            "architecture": "unknown",
+            "os": "unknown"
+          }
+        }
+      ]
+    }
+  },
+  "failure": "The loader deserializes this referenced index as an image manifest and reports missing field config",
+  "platform_status": "Prior local experimental build; not released-platform acceptance"
+}
