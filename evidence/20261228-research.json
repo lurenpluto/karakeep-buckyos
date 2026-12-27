@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-27 17:55:53 UTC",
+  "research_date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "stage": "documentation-and-source-review",
+  "upstream": {
+    "repository": "karakeep-app/karakeep",
+    "default_branch": "main",
+    "main_commit": "7fb406c24d0febae30c328a0049f33084ceb3804",
+    "release": {
+      "version": "0.36.0",
+      "tag": "v0.36.0",
+      "published_at": "2026-12-06T03:06:52Z",
+      "commit": "99bd9915f9c7fb946142244ef2562e68434a9024",
+      "url": "https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0"
+    },
+    "mobile_expo_config_version": "1.16.0",
+    "mobile_installed_version": null,
+    "license": "GNU AGPL v3"
+  },
+  "platform": {
+    "repository": "buckyos/buckyos",
+    "local_head": "91eab6aafc47bc3d38d311bb2619c3669e14c443",
+    "local_head_includes_unreleased_prototypes": true,
+    "working_tree_dirty": true,
+    "pre_prototype_baseline": "a99e27235a4604507e87bcdb9cf94e9d27cdde4e",
+    "target_runtime_version": null,
+    "cookbook_commit": "278b3cffcc7bfa85587b673754ea2d604603f3ef"
+  },
+  "checks": [
+    {
+      "name": "source-version-comparison",
+      "result": "completed",
+      "details": "Stable minimal mode has no search without Meili; main adds basic fallback. Stable MCP docs describe separate API-key client; main adds embedded remote MCP."
+    },
+    {
+      "name": "docker-start-baseline-comparison",
+      "result": "equal",
+      "sha256": "6b728e33991548e5ad4921b1378c3fe8731a02d2d937a89bb5f0be578980148b"
+    },
+    {
+      "name": "application-data-path-baseline-comparison",
+      "result": "equal",
+      "sha256": "47bcd367f510150ce2c306a376f2de34709142258a69c9239840154e79a498e2"
+    },
+    {
+      "name": "built-in-backup-scope",
+      "result": "source-reviewed",
+      "details": "Release backup ZIP contains user export JSON; exporters excludes asset types. Not an instance snapshot."
+    },
+    {
+      "name": "health-scope",
+      "result": "source-reviewed",
+      "details": "Release /api/health returns Web app is working; no dependency probe in handler."
+    },
+    {
+      "name": "mobile-custom-server",
+      "result": "source-reviewed",
+      "details": "Release server-address screen accepts a custom origin; no real-device test."
+    },
+    {
+      "name": "full-compose-runtime",
+      "result": "not-run"
+    },
+    {
+      "name": "container-image-manifest-and-abi",
+      "result": "not-run"
+    },
+    {
+      "name": "pikg-build-and-install",
+      "result": "not-run"
+    },
+    {
+      "name": "mobile-and-browser-clients",
+      "result": "not-run"
+    },
+    {
+      "name": "backup-restore",
+      "result": "not-run"
+    },
+    {
+      "name": "sn-routing-and-recovery",
+      "result": "not-run"
+    }
+  ],
+  "sources": [
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "LICENSE",
+      "ref": "main",
+      "blob_sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+      "line_count": 662,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/LICENSE"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docker/Dockerfile",
+      "ref": "main",
+      "blob_sha": "f8e5776cec378d7f21839640f5c73c22b3154745",
+      "line_count": 382,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/docker/Dockerfile"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "apps/web/next.config.mjs",
+      "ref": "main",
+      "blob_sha": "4d41604dd18ddcaeb8495d1e0015e902eaf95fc3",
+      "line_count": 101,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/apps/web/next.config.mjs"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "apps/web/server/auth.ts",
+      "ref": "main",
+      "blob_sha": "2eb208dbe7bda683af5b821454480b5a2f7300f4",
+      "line_count": 829,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/apps/web/server/auth.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "packages/db/drizzle.ts",
+      "ref": "main",
+      "blob_sha": "d6230d7db3bae64abe613984ee3666d72fbdfe12",
+      "line_count": 46,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/packages/db/drizzle.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "packages/plugins/queue-liteque/src/index.ts",
+      "ref": "main",
+      "blob_sha": "9eb1f3d6f57d882d550e8b2e53ef748561b1fa0e",
+      "line_count": 161,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/packages/plugins/queue-liteque/src/index.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "packages/api/routes/health.ts",
+      "ref": "main",
+      "blob_sha": "64c2d45be3ffc8bcf6f7553c1c6c4218bdb8c745",
+      "line_count": 17,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/packages/api/routes/health.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "apps/workers/workers/backupWorker.ts",
+      "ref": "main",
+      "blob_sha": "ccb2734098ac0e71d818653162b252fa57df7eff",
+      "line_count": 523,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/apps/workers/workers/backupWorker.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "packages/trpc/models/backups.ts",
+      "ref": "main",
+      "blob_sha": "2acc6ae4e4365425b8db6aa0a9d8fffb4e038864",
+      "line_count": 170,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/packages/trpc/models/backups.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docs/docs/02-installation/07-minimal-install.md",
+      "ref": "main",
+      "blob_sha": "b8234858a447a8401a254d367e81d6318225fb95",
+      "line_count": 55,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/docs/docs/02-installation/07-minimal-install.md"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docs/docs/06-administration/01-security-considerations.md",
+      "ref": "main",
+      "blob_sha": "5c683e93ce1fb265f426f1775fb7713ae977649e",
+      "line_count": 64,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/docs/docs/06-administration/01-security-considerations.md"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docs/docs/06-administration/06-server-migration.md",
+      "ref": "main",
+      "blob_sha": "4afb0e929de8018a7c7a25e997be84c0d9786cf0",
+      "line_count": 76,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/docs/docs/06-administration/06-server-migration.md"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docs/docs/06-administration/10-meilisearch-upgrade.md",
+      "ref": "main",
+      "blob_sha": "fb9c3384b5d2230979647fe7c803f8588ea9958b",
+      "line_count": 94,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/docs/docs/06-administration/10-meilisearch-upgrade.md"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docs/docs/06-administration/02-FAQ.md",
+      "ref": "main",
+      "blob_sha": "789ceaa0498ed1f387539ea48ac1665d841102a1",
+      "line_count": 67,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/docs/docs/06-administration/02-FAQ.md"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docs/docs/06-administration/05-troubleshooting.md",
+      "ref": "main",
+      "blob_sha": "64f020dc484281267b8776646aea08470913c4ab",
+      "line_count": 116,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/docs/docs/06-administration/05-troubleshooting.md"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docs/docs/05-integrations/03-mcp.md",
+      "ref": "main",
+      "blob_sha": "9a7c9d207810c9cd40772ac75ec60a2e2ba0ce08",
+      "line_count": 184,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/docs/docs/05-integrations/03-mcp.md"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docker/Dockerfile",
+      "ref": "v0.36.0",
+      "blob_sha": "dc960a5d48f094bdf9a9c55044e98b48ff042e00",
+      "line_count": 361,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/docker/Dockerfile"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "packages/api/routes/health.ts",
+      "ref": "v0.36.0",
+      "blob_sha": "64c2d45be3ffc8bcf6f7553c1c6c4218bdb8c745",
+      "line_count": 17,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/packages/api/routes/health.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "apps/web/server/auth.ts",
+      "ref": "v0.36.0",
+      "blob_sha": "f42ad941be4076e4814a596da9576e4e2862b0d1",
+      "line_count": 652,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/apps/web/server/auth.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "apps/workers/workers/backupWorker.ts",
+      "ref": "v0.36.0",
+      "blob_sha": "9056139cf8b30258534e4ef0eeb65c64e456807d",
+      "line_count": 496,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/apps/workers/workers/backupWorker.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "packages/shared/config.ts",
+      "ref": "v0.36.0",
+      "blob_sha": "d2dd39086245d422d11f3ba2687092025b4d108b",
+      "line_count": 785,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/packages/shared/config.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "apps/mobile/package.json",
+      "ref": "v0.36.0",
+      "blob_sha": "5df940119217f9a7869b4f180d22cb0fba7fc670",
+      "line_count": 122,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/apps/mobile/package.json"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "apps/mobile/app.config.js",
+      "ref": "v0.36.0",
+      "blob_sha": "7fe51415659f6b6a57d8a949f3ef5f9905d28e39",
+      "line_count": 139,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/apps/mobile/app.config.js"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "apps/mobile/app/server-address.tsx",
+      "ref": "v0.36.0",
+      "blob_sha": "bbde294d821ae9be9d337cf6b576aee88a34f1e4",
+      "line_count": 214,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/apps/mobile/app/server-address.tsx"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docs/docs/05-integrations/03-mcp.md",
+      "ref": "v0.36.0",
+      "blob_sha": "c5fb40b80cfeeec6bfdab7201ef73af0c2d96421",
+      "line_count": 93,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/docs/docs/05-integrations/03-mcp.md"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "packages/db/drizzle.config.ts",
+      "ref": "v0.36.0",
+      "blob_sha": "108a07f68bef9fb7ddfbc378e27305533c820c80",
+      "line_count": 19,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/packages/db/drizzle.config.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "packages/plugins/queue-liteque/src/index.ts",
+      "ref": "v0.36.0",
+      "blob_sha": "9eb1f3d6f57d882d550e8b2e53ef748561b1fa0e",
+      "line_count": 161,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/packages/plugins/queue-liteque/src/index.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "packages/shared-server/src/plugins.ts",
+      "ref": "v0.36.0",
+      "blob_sha": "8832231608584ef4abfbcbdcc5a650862ef2a51e",
+      "line_count": 51,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/packages/shared-server/src/plugins.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "apps/web/next.config.mjs",
+      "ref": "v0.36.0",
+      "blob_sha": "a8918ead000638498b241894351e971546c93f08",
+      "line_count": 75,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/apps/web/next.config.mjs"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docs/help/quick-sharing.md",
+      "ref": "v0.36.0",
+      "blob_sha": "ebb68217af9fa5cd2ca07427f7d446d4726709d2",
+      "line_count": 25,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/docs/help/quick-sharing.md"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "packages/shared/import-export/exporters.ts",
+      "ref": "v0.36.0",
+      "blob_sha": "bb6c318c5ddab9e072e0713d34c62c366bb111de",
+      "line_count": 140,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/packages/shared/import-export/exporters.ts"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docker/root/etc/s6-overlay/s6-rc.d/svc-workers/run",
+      "ref": "v0.36.0",
+      "blob_sha": "550f77b040f8eff54ae65616acdf410d4425d40c",
+      "line_count": 6,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/docker/root/etc/s6-overlay/s6-rc.d/svc-workers/run"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docker/root/etc/s6-overlay/s6-rc.d/svc-web/run",
+      "ref": "v0.36.0",
+      "blob_sha": "cae73da4f6071323adee60effae8a42d647f49b7",
+      "line_count": 6,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/docker/root/etc/s6-overlay/s6-rc.d/svc-web/run"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docker/root/etc/s6-overlay/s6-rc.d/init-db-migration/run",
+      "ref": "v0.36.0",
+      "blob_sha": "c4c2a553d48beb560f90436ca167faf839871baf",
+      "line_count": 7,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/docker/root/etc/s6-overlay/s6-rc.d/init-db-migration/run"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docker/docker-compose.yml",
+      "ref": "main",
+      "blob_sha": "9afc8c73eb523191e30811121e46f140c1616db3",
+      "line_count": 45,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docker/docker-compose.yml",
+      "ref": "v0.36.0",
+      "blob_sha": "9afc8c73eb523191e30811121e46f140c1616db3",
+      "line_count": 45,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/docker/docker-compose.yml"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docs/docs/02-installation/07-minimal-install.md",
+      "ref": "v0.36.0",
+      "blob_sha": "9e06899a5a12072e036ec567f32e3b3c1599d987",
+      "line_count": 54,
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/docs/docs/02-installation/07-minimal-install.md"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "path": "docker/docker-bake.hcl",
+      "ref": "main",
+      "blob_sha": "c8499853780b060acfe4b51bdb2ccf1e3b2e3702",
+      "line_count": 104,
+      "url": "https://github.com/karakeep-app/karakeep/blob/main/docker/docker-bake.hcl"
+    }
+  ],
+  "issue_snapshots": [
+    {
+      "number": 955,
+      "title": "[Bug][node-daemon] Docker 29 导出的嵌套 OCI index 镜像通过 PIKG 校验后无法自动装载",
+      "state": "open",
+      "updated_at": "2026-12-27T13:45:37Z",
+      "url": "https://github.com/buckyos/buckyos/issues/955",
+      "review": "issue body and metadata"
+    },
+    {
+      "number": 958,
+      "title": "[Feature][App Runtime / Installer] 补齐容器应用的实例配置和公开地址传递，使同一 PIKG 可跨 Zone 安装",
+      "state": "open",
+      "updated_at": "2026-12-27T13:45:35Z",
+      "url": "https://github.com/buckyos/buckyos/issues/958",
+      "review": "issue body and metadata"
+    },
+    {
+      "number": 980,
+      "title": "[Feature / Desktop] 为禁止 iframe 嵌入的 Web 应用提供打开方式声明和可操作提示",
+      "state": "open",
+      "updated_at": "2026-12-27T14:28:10Z",
+      "url": "https://github.com/buckyos/buckyos/issues/980",
+      "review": "issue body and metadata"
+    },
+    {
+      "number": 975,
+      "title": "[Discussion][Installer / Scheduler] 明确非 RDB App 的部署验收、健康基线与失败恢复",
+      "state": "open",
+      "updated_at": "2026-12-27T10:43:29Z",
+      "url": "https://github.com/buckyos/buckyos/issues/975",
+      "review": "issue body and metadata"
+    }
+  ],
+  "duplicate_issue_searches": [
+    {
+      "query": "repo:buckyos/buckyos is:issue \"compose\"",
+      "total": 5,
+      "matches": [
+        {
+          "number": 791,
+          "title": "[Feature] 补齐第三方应用分享契约：统一入口、发布结果回执与短 ID 交接",
+          "url": "https://github.com/buckyos/buckyos/issues/791"
+        },
+        {
+          "number": 842,
+          "title": "[Feature] HomeStation 允许第三方应用提交已有帖子的更新预览，并按预期版本确认发布",
+          "url": "https://github.com/buckyos/buckyos/issues/842"
+        },
+        {
+          "number": 574,
+          "title": "OpenDAN 入站消息扁平化导致附件归属和消息边界丢失",
+          "url": "https://github.com/buckyos/buckyos/issues/574"
+        },
+        {
+          "number": 10,
+          "title": "🚀🚀🚀BuckyOS Launch!",
+          "url": "https://github.com/buckyos/buckyos/issues/10"
+        },
+        {
+          "number": 11,
+          "title": "BuckyOS DAO establishment proposal & DEMO statement~ ",
+          "url": "https://github.com/buckyos/buckyos/issues/11"
+        }
+      ]
+    },
+    {
+      "query": "repo:buckyos/buckyos is:issue \"sidecar\"",
+      "total": 1,
+      "matches": [
+        {
+          "number": 500,
+          "title": "讨论：默认 RTCP direct route 是否应只使用 Device DID",
+          "url": "https://github.com/buckyos/buckyos/issues/500"
+        }
+      ]
+    },
+    {
+      "query": "repo:buckyos/buckyos is:issue \"多容器\"",
+      "total": 5,
+      "matches": [
+        {
+          "number": 835,
+          "title": "[Bug] SELinux blocks writes to /tmp in Docker apps and to data and log directories in script apps",
+          "url": "https://github.com/buckyos/buckyos/issues/835"
+        },
+        {
+          "number": 544,
+          "title": "[OpenDAN] AgentRootFS 本地修改保护范围过宽，导致核心 Behavior 无法随安装包升级",
+          "url": "https://github.com/buckyos/buckyos/issues/544"
+        },
+        {
+          "number": 523,
+          "title": "Jarvis 容器收不到宿主机 msg-center 发布的 KEvent",
+          "url": "https://github.com/buckyos/buckyos/issues/523"
+        },
+        {
+          "number": 524,
+          "title": "KEvent client 在 transport 暂时不可用后无法自动恢复",
+          "url": "https://github.com/buckyos/buckyos/issues/524"
+        },
+        {
+          "number": 40,
+          "title": "Automation Requirements for BuckyOS CI Testing and Nightly Deployment",
+          "url": "https://github.com/buckyos/buckyos/issues/40"
+        }
+      ]
+    }
+  ],
+  "actions": {
+    "runtime_started": false,
+    "dependencies_installed": false,
+    "connected_to_204": false,
+    "platform_changed": false,
+    "github_issue_created": false,
+    "github_comment_posted": false,
+    "git_initialized": false,
+    "git_committed": false,
+    "git_pushed": false
+  },
+  "limits": [
+    "Current source review is not proof of an official platform release or runtime behavior.",
+    "Search coverage is bounded; no direct multi-container issue found does not prove none exists.",
+    "Public URLs and source hashes are evidence references, not Git dependency declarations."
+  ]
+}
+

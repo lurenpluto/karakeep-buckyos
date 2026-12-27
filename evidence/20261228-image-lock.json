@@ -1,0 +1,29 @@
+{
+  "KARAKEEP_IMAGE": {
+    "requested": "ghcr.io/karakeep-app/karakeep:0.36.0",
+    "resolved": "ghcr.io/karakeep-app/karakeep@sha256:b6edd18580d4db13093fcddc6cd1fafc9787524a265c4060352f34c91ca8c9d2",
+    "id": "sha256:b6edd18580d4db13093fcddc6cd1fafc9787524a265c4060352f34c91ca8c9d2",
+    "architecture": "amd64",
+    "size_bytes": 2044264176,
+    "version": "0.36.0",
+    "revision": null
+  },
+  "CHROME_IMAGE": {
+    "requested": "ghcr.io/karakeep-app/karakeep-chrome:release",
+    "resolved": "ghcr.io/karakeep-app/karakeep-chrome@sha256:262d67285177e3cb00dd3746a5eb863330847f4826fb1888624396eeea6a78fc",
+    "id": "sha256:262d67285177e3cb00dd3746a5eb863330847f4826fb1888624396eeea6a78fc",
+    "architecture": "amd64",
+    "size_bytes": 1518194139,
+    "version": null,
+    "revision": "9283ea4dcb0b6907bd65cecd7048a0495ed10138"
+  },
+  "MEILI_IMAGE": {
+    "requested": "getmeili/meilisearch:v1.55.0",
+    "resolved": "getmeili/meilisearch@sha256:ff546679970126f8822e15d1b6a06bfbff1f2ce2e43f810cfb5258012f92de5c",
+    "id": "sha256:ff546679970126f8822e15d1b6a06bfbff1f2ce2e43f810cfb5258012f92de5c",
+    "architecture": "amd64",
+    "size_bytes": 481697933,
+    "version": null,
+    "revision": "420ff1362801adb58c938aec89700e8f7e32e566"
+  }
+}

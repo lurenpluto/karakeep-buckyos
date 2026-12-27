@@ -1,0 +1,137 @@
+{
+  "created_utc": "2026-12-27T18:20:22.079156+00:00",
+  "first_sample": "2026-12-27T18:03:55.340835+00:00",
+  "last_sample": "2026-12-27T18:19:45.717040+00:00",
+  "measurement": "Docker stats working-set style memory; not process RSS; CPU 100% is one logical CPU",
+  "scope": "main project only; web + chrome + meilisearch summed per complete one-second sample bucket",
+  "interval": "approximately 5 seconds; short peaks may be missed",
+  "sample_errors": 0,
+  "observed_sampling_gaps_over_12s": [
+    {
+      "from_utc": "2026-12-27T18:05:01",
+      "to_utc": "2026-12-27T18:06:50",
+      "seconds": 109.0
+    }
+  ],
+  "incomplete_buckets_excluded": 1,
+  "service_peaks": {
+    "fixture": {
+      "memory_mib": 16.7,
+      "cpu_percent": 0.16,
+      "pids": 7
+    },
+    "web": {
+      "memory_mib": 516.5,
+      "cpu_percent": 124.36,
+      "pids": 41
+    },
+    "meilisearch": {
+      "memory_mib": 19.02,
+      "cpu_percent": 2.08,
+      "pids": 13
+    },
+    "chrome": {
+      "memory_mib": 269.6,
+      "cpu_percent": 45.3,
+      "pids": 206
+    },
+    "edge": {
+      "memory_mib": 28.67,
+      "cpu_percent": 7.23,
+      "pids": 11
+    }
+  },
+  "phases": {
+    "startup": {
+      "samples": 14,
+      "memory_mib": {
+        "min": 387.948,
+        "median": 389.248,
+        "max": 404.148
+      },
+      "cpu_percent": {
+        "min": 0.47,
+        "median": 0.57,
+        "max": 0.8
+      }
+    },
+    "idle": {
+      "samples": 7,
+      "memory_mib": {
+        "min": 353.748,
+        "median": 355.448,
+        "max": 405.348
+      },
+      "cpu_percent": {
+        "min": 0.48,
+        "median": 0.54,
+        "max": 1.04
+      }
+    },
+    "functional": {
+      "samples": 66,
+      "memory_mib": {
+        "min": 197.643,
+        "median": 424.79,
+        "max": 675.295
+      },
+      "cpu_percent": {
+        "min": 0.32,
+        "median": 0.67,
+        "max": 62.16
+      }
+    },
+    "batch": {
+      "samples": 22,
+      "memory_mib": {
+        "min": 503.74,
+        "median": 607.285,
+        "max": 737.55
+      },
+      "cpu_percent": {
+        "min": 0.65,
+        "median": 14.305,
+        "max": 154.53
+      }
+    },
+    "restart": {
+      "samples": 21,
+      "memory_mib": {
+        "min": 194.753,
+        "median": 368.27,
+        "max": 559.98
+      },
+      "cpu_percent": {
+        "min": 0.5,
+        "median": 0.78,
+        "max": 57.8
+      }
+    },
+    "idle-final": {
+      "samples": 30,
+      "memory_mib": {
+        "min": 389.54,
+        "median": 393.29,
+        "max": 400.5
+      },
+      "cpu_percent": {
+        "min": 0.47,
+        "median": 0.55,
+        "max": 3.24
+      }
+    },
+    "restore-validation": {
+      "samples": 7,
+      "memory_mib": {
+        "min": 393.14,
+        "median": 407.86,
+        "max": 604.07
+      },
+      "cpu_percent": {
+        "min": 0.55,
+        "median": 1.01,
+        "max": 1.71
+      }
+    }
+  }
+}

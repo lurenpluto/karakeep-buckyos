@@ -1,0 +1,142 @@
+{
+  "containers": [
+    {
+      "name": "/kk-lab-main-web-1",
+      "networks": [
+        "kk-lab-main_isolated"
+      ],
+      "ports": {
+        "3000/tcp": null
+      },
+      "mounts": [
+        {
+          "source": "/home/bucky/work/karakeep-buckyos/.local/main/app-data",
+          "destination": "/data",
+          "rw": true
+        }
+      ],
+      "privileged": false,
+      "restart_policy": {
+        "Name": "no",
+        "MaximumRetryCount": 0
+      },
+      "memory_limit_bytes": 3221225472,
+      "nano_cpus": 2000000000
+    },
+    {
+      "name": "/kk-lab-main-fixture-1",
+      "networks": [
+        "kk-lab-main_isolated"
+      ],
+      "ports": {
+        "3000/tcp": null
+      },
+      "mounts": [
+        {
+          "source": "/home/bucky/work/karakeep-buckyos/fixtures",
+          "destination": "/fixtures",
+          "rw": false
+        }
+      ],
+      "privileged": false,
+      "restart_policy": {
+        "Name": "no",
+        "MaximumRetryCount": 0
+      },
+      "memory_limit_bytes": 134217728,
+      "nano_cpus": 250000000
+    },
+    {
+      "name": "/kk-lab-main-edge-1",
+      "networks": [
+        "kk-lab-main_entrance",
+        "kk-lab-main_isolated"
+      ],
+      "ports": {
+        "3000/tcp": null,
+        "8081/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18480"
+          }
+        ]
+      },
+      "mounts": [
+        {
+          "source": "/home/bucky/work/karakeep-buckyos/fixtures",
+          "destination": "/fixtures",
+          "rw": false
+        }
+      ],
+      "privileged": false,
+      "restart_policy": {
+        "Name": "no",
+        "MaximumRetryCount": 0
+      },
+      "memory_limit_bytes": 134217728,
+      "nano_cpus": 250000000
+    },
+    {
+      "name": "/kk-lab-main-meilisearch-1",
+      "networks": [
+        "kk-lab-main_isolated"
+      ],
+      "ports": {
+        "7700/tcp": null
+      },
+      "mounts": [
+        {
+          "source": "/home/bucky/work/karakeep-buckyos/.local/main/meili-data",
+          "destination": "/meili_data",
+          "rw": true
+        }
+      ],
+      "privileged": false,
+      "restart_policy": {
+        "Name": "no",
+        "MaximumRetryCount": 0
+      },
+      "memory_limit_bytes": 1073741824,
+      "nano_cpus": 1000000000
+    },
+    {
+      "name": "/kk-lab-main-chrome-1",
+      "networks": [
+        "kk-lab-main_isolated"
+      ],
+      "ports": {
+        "9222/tcp": null
+      },
+      "mounts": [],
+      "privileged": false,
+      "restart_policy": {
+        "Name": "no",
+        "MaximumRetryCount": 0
+      },
+      "memory_limit_bytes": 1610612736,
+      "nano_cpus": 1500000000
+    }
+  ],
+  "networks": [
+    {
+      "name": "kk-lab-main_isolated",
+      "internal": true,
+      "subnets": [
+        {
+          "Subnet": "172.18.0.0/16",
+          "Gateway": "172.18.0.1"
+        }
+      ]
+    },
+    {
+      "name": "kk-lab-main_entrance",
+      "internal": false,
+      "subnets": [
+        {
+          "Subnet": "172.19.0.0/16",
+          "Gateway": "172.19.0.1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "checks": {
+    "python_ast": true,
+    "markdown_local_links": true,
+    "json_parse": true,
+    "private_values_absent_from_public_files": true
+  },
+  "public_files_checked": 26,
+  "main": [
+    {
+      "name": "/kk-lab-main-chrome-1",
+      "status": "running",
+      "oom_killed": false
+    },
+    {
+      "name": "/kk-lab-main-edge-1",
+      "status": "running",
+      "oom_killed": false
+    },
+    {
+      "name": "/kk-lab-main-fixture-1",
+      "status": "running",
+      "oom_killed": false
+    },
+    {
+      "name": "/kk-lab-main-meilisearch-1",
+      "status": "running",
+      "oom_killed": false
+    },
+    {
+      "name": "/kk-lab-main-web-1",
+      "status": "running",
+      "oom_killed": false
+    }
+  ],
+  "restore": [
+    {
+      "name": "/kk-lab-restore-chrome-1",
+      "status": "exited"
+    },
+    {
+      "name": "/kk-lab-restore-edge-1",
+      "status": "exited"
+    },
+    {
+      "name": "/kk-lab-restore-fixture-1",
+      "status": "exited"
+    },
+    {
+      "name": "/kk-lab-restore-meilisearch-1",
+      "status": "exited"
+    },
+    {
+      "name": "/kk-lab-restore-web-1",
+      "status": "exited"
+    }
+  ],
+  "restore_sqlite_integrity": {
+    "db.db": "ok",
+    "queue.db": "ok"
+  }
+}

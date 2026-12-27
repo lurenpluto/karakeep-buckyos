@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-12-27T19:40:22.601974+00:00",
+  "scope": "Initial local Git archive; no service restart, deployment, or remote push",
+  "branch": "main",
+  "origin": "https://github.com/lurenpluto/karakeep-buckyos.git",
+  "project_license": "AGPL-3.0-only",
+  "checks": {
+    "python_syntax": "pass",
+    "node_syntax": "pass",
+    "integration_cli_help_and_root_resolution": "pass",
+    "compose_main_and_restore_config": "pass",
+    "markdown_local_links": "pass",
+    "json_and_jsonl_parse": "pass",
+    "staged_private_value_scan": "pass",
+    "instance_data_and_backups_excluded": "pass",
+    "fixture_bytes_and_sha256": "unchanged",
+    "published_issue_body_sha256": "unchanged",
+    "license_standard_text_blob": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+    "git_diff_check": "pass"
+  },
+  "staged_files_checked_before_this_receipt": 37,
+  "business_regression": "Prior 2026-12-28 functional/restart/restore evidence retained; not rerun for archive-only changes",
+  "rust_checks": "Not applicable: no Rust changes"
+}

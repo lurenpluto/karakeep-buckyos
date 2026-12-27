@@ -1,0 +1,12 @@
+{
+  "created_utc": "20261227T181725",
+  "sha256": "3a27768657ef51f039222cb5459dcc5a23390cc0b38b44997049214b1ad3252f",
+  "bytes": 15861760,
+  "writers_stopped": true,
+  "scope": [
+    "app-data",
+    "meili-data",
+    "instance.env",
+    "credentials.json"
+  ]
+}

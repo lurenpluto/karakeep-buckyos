@@ -1,0 +1,27 @@
+2026-12-27T18:06:23.044Z info: Starting search indexing worker ...
+2026-12-27T18:06:23.045Z info: Starting asset preprocessing worker ...
+2026-12-27T18:06:23.088Z info: Starting crawler worker ...
+2026-12-27T18:06:23.088Z info: Starting crawler worker ...
+2026-12-27T18:06:26.642Z info: --> HEAD /api/health 200 0ms
+2026-12-27T18:06:56.678Z info: --> HEAD /api/health 200 1ms
+2026-12-27T18:07:24.232Z info: [assetPreprocessing][8] Starting an asset preprocessing job for bookmark with id "untnj7hug8dq4v0dpyqq3yuh"
+2026-12-27T18:07:24.236Z info: [assetPreprocessing][8] Attempting to extract text from image using Tesseract.
+2026-12-27T18:07:26.517Z info: Starting search indexing worker ...
+2026-12-27T18:07:26.518Z info: Starting asset preprocessing worker ...
+2026-12-27T18:07:26.561Z info: Starting crawler worker ...
+2026-12-27T18:07:26.561Z info: Starting crawler worker ...
+2026-12-27T18:07:26.582Z info: [assetPreprocessing][10] Starting an asset preprocessing job for bookmark with id "c1ir0n9qmtvnnh89hwgdupzp"
+2026-12-27T18:07:26.590Z info: [assetPreprocessing][10] Attempting to process the pdf (text: true, screenshot: true).
+2026-12-27T18:07:26.722Z info: --> HEAD /api/health 200 0ms
+2026-12-27T18:07:26.881Z info: [assetPreprocessing][10] Extracted 77 characters from pdf.
+2026-12-27T18:07:27.088Z info: [assetPreprocessing][10] Successfully saved PDF screenshot to database
+2026-12-27T18:07:27.097Z info: [assetPreprocessing][10] Completed successfully
+2026-12-27T18:07:56.755Z info: --> HEAD /api/health 200 0ms
+Error: TypeError: fetch failed
+    at Worker.<anonymous> (/app/apps/workers/node_modules/.pnpm/tesseract.js@7.0.0/node_modules/tesseract.js/src/createWorker.js:217:15)
+Node.js v24.23.0
+
+After preloading OCR cache:
+2026-12-27T18:12:21.293Z info: [assetPreprocessing][24] Starting an asset preprocessing job for bookmark with id "ohgh98ls42ojchr0j4kam9ub"
+2026-12-27T18:12:21.297Z info: [assetPreprocessing][24] Attempting to extract text from image using Tesseract.
+2026-12-27T18:12:21.497Z info: [assetPreprocessing][24] Completed successfully

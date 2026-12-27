@@ -1,0 +1,43 @@
+{
+  "checked_on": "2026-12-28",
+  "project_license": "AGPL-3.0-only",
+  "choice_confirmed_by_maintainer": true,
+  "upstream_sources": [
+    {
+      "repository": "karakeep-app/karakeep",
+      "ref": "v0.36.0",
+      "path": "LICENSE",
+      "git_blob_sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/LICENSE",
+      "observation": "GNU AGPL version 3 standard text; preserve upstream terms"
+    },
+    {
+      "repository": "karakeep-app/karakeep",
+      "ref": "v0.36.0",
+      "path": "docker/docker-compose.yml",
+      "git_blob_sha": "9afc8c73eb523191e30811121e46f140c1616db3",
+      "url": "https://github.com/karakeep-app/karakeep/blob/v0.36.0/docker/docker-compose.yml",
+      "observation": "compose.yaml adapted for isolated lab; source attribution retained"
+    },
+    {
+      "repository": "buckyos/buckyos",
+      "ref": "main",
+      "path": "LICENSE",
+      "git_blob_sha": "0c97efd25b5974b974ed9a8a18207bc4f55bb338",
+      "url": "https://github.com/buckyos/buckyos/blob/main/LICENSE"
+    },
+    {
+      "repository": "buckyos/buckyos",
+      "ref": "main",
+      "path": "src/Cargo.toml",
+      "git_blob_sha": "ff858bedade070934ab855b3a62856d7960c9990",
+      "url": "https://github.com/buckyos/buckyos/blob/main/src/Cargo.toml",
+      "observation": "workspace license = AGPL-3.0-only"
+    }
+  ],
+  "standard_reference": "https://spdx.org/licenses/AGPL-3.0-only.html",
+  "scope": "Original project materials plus attributed upstream Compose adaptation; no blanket relicensing of upstream images, packages, UI or trademarks",
+  "binary_distribution": false,
+  "image_contents_license_audit": "not completed; required before packaging and distributing images/PIKG",
+  "git_source_dependencies_added": false
+}

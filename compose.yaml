@@ -1,0 +1,101 @@
+services:
+  web:
+    image: ${KARAKEEP_IMAGE:?required}
+    restart: "no"
+    volumes:
+      - "${INSTANCE_DIR:?required}/app-data:/data"
+    environment:
+      DATA_DIR: /data
+      NEXTAUTH_URL: "http://127.0.0.1:${WEB_PORT}"
+      NEXTAUTH_SECRET: "${NEXTAUTH_SECRET:?required}"
+      AUTH_TRUSTED_ORIGINS: ""
+      DISABLE_SIGNUPS: "${DISABLE_SIGNUPS:-true}"
+      MEILI_ADDR: http://meilisearch:7700
+      MEILI_MASTER_KEY: "${MEILI_MASTER_KEY:?required}"
+      BROWSER_WEB_URL: http://chrome:9222
+      CRAWLER_ALLOWED_INTERNAL_HOSTNAMES: fixture
+      CRAWLER_VIDEO_DOWNLOAD: "false"
+      CRAWLER_VIDEO_DOWNLOAD_ON_DEMAND: "false"
+      CRAWLER_FULL_PAGE_ARCHIVE: "false"
+      CRAWLER_NUM_WORKERS: "1"
+      CRAWLER_ENABLE_ADBLOCKER: "false"
+      OCR_CACHE_DIR: /data/ocr-cache
+      DISABLE_NEW_RELEASE_CHECK: "true"
+      LOG_LEVEL: info
+    mem_limit: 3g
+    cpus: 2.0
+    pids_limit: 256
+    networks: [isolated]
+    logging: &logging
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+  chrome:
+    image: ${CHROME_IMAGE:?required}
+    restart: "no"
+    init: true
+    command:
+      - --disable-gpu
+      - --disable-dev-shm-usage
+      - --hide-scrollbars
+      - --disable-blink-features=AutomationControlled
+      - --window-size=1440,900
+    mem_limit: 1536m
+    cpus: 1.5
+    pids_limit: 256
+    networks: [isolated]
+    logging: *logging
+  meilisearch:
+    image: ${MEILI_IMAGE:?required}
+    restart: "no"
+    environment:
+      MEILI_NO_ANALYTICS: "true"
+      MEILI_MASTER_KEY: "${MEILI_MASTER_KEY:?required}"
+      MEILI_MAX_INDEXING_MEMORY: 256Mb
+    volumes:
+      - "${INSTANCE_DIR:?required}/meili-data:/meili_data"
+    mem_limit: 1g
+    cpus: 1.0
+    pids_limit: 128
+    networks: [isolated]
+    logging: *logging
+  fixture:
+    image: ${KARAKEEP_IMAGE:?required}
+    restart: "no"
+    entrypoint: [node, /fixtures/server.mjs]
+    user: "1000:1000"
+    working_dir: /fixtures
+    volumes:
+      - "${PROJECT_DIR:?required}/fixtures:/fixtures:ro"
+    read_only: true
+    healthcheck:
+      disable: true
+    tmpfs: [/tmp]
+    mem_limit: 128m
+    cpus: 0.25
+    pids_limit: 64
+    networks: [isolated]
+    logging: *logging
+  edge:
+    image: ${KARAKEEP_IMAGE:?required}
+    restart: "no"
+    entrypoint: [node, /fixtures/proxy.mjs]
+    user: "1000:1000"
+    working_dir: /fixtures
+    ports:
+      - "127.0.0.1:${WEB_PORT:?required}:8081"
+    volumes:
+      - "${PROJECT_DIR:?required}/fixtures:/fixtures:ro"
+    read_only: true
+    healthcheck:
+      disable: true
+    mem_limit: 128m
+    cpus: 0.25
+    pids_limit: 64
+    networks: [isolated, entrance]
+    logging: *logging
+networks:
+  isolated:
+    internal: true
+  entrance: {}

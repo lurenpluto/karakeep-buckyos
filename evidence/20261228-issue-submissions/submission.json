@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-28",
+  "repository": "buckyos/buckyos",
+  "scope": "Two new suggestion issues and one comment; no platform implementation or deployment",
+  "method": "GitHub CLI after read-only connector returned 403 on create; readback via GitHub connector",
+  "issues": [
+    {
+      "tracking_id": "BKO-KK-001",
+      "number": 981,
+      "title": "[Discussion][App Runtime] 多组件第三方应用的统一交付、内部发现与生命周期（Karakeep）",
+      "url": "https://github.com/buckyos/buckyos/issues/981",
+      "state": "open",
+      "labels": [
+        "suggestion"
+      ],
+      "created_at": "2026-12-27T18:46:24Z",
+      "body_file": "issue-bko-kk-001.md",
+      "body_readback_matches": true,
+      "body_sha256": "993b71f18c08075c639f345279287d752ccee87588aeb04fa16023ad0730a79f"
+    },
+    {
+      "tracking_id": "BKO-KK-003",
+      "number": 982,
+      "title": "[Discussion][App Runtime] 第三方应用的后台功能健康、停写备份与恢复验收（Karakeep）",
+      "url": "https://github.com/buckyos/buckyos/issues/982",
+      "state": "open",
+      "labels": [
+        "suggestion"
+      ],
+      "created_at": "2026-12-27T18:46:37Z",
+      "body_file": "issue-bko-kk-003.md",
+      "body_readback_matches": true,
+      "body_sha256": "2e7e993c6afbf5e002ac67a9b57094cff10667b0a5ac84dfa9666575e71f591f"
+    }
+  ],
+  "comment": {
+    "tracking_id": "BKO-KK-002",
+    "issue_number": 958,
+    "id": 8127781712,
+    "url": "https://github.com/buckyos/buckyos/issues/958#issuecomment-8127781712",
+    "created_at": "2026-12-27T18:46:47Z",
+    "body_file": "comment-958.md",
+    "body_readback_matches": true,
+    "body_sha256": "ce879b4f231339e4c93ee92521aba6b73645aff9f2006ab12d7691d288d064e8"
+  },
+  "related_issue_975": {
+    "url": "https://github.com/buckyos/buckyos/issues/975",
+    "body_unchanged": true,
+    "comments_before": 0,
+    "comments_after": 0
+  },
+  "deferred": [
+    "BKO-KK-004",
+    "PIKG cold install (#955)",
+    "Desktop embedding (#980)",
+    "upstream offline OCR behavior",
+    "Docker lab networking and developer-tool observations"
+  ],
+  "platform_changes": false,
+  "remote_ood_access": false,
+  "commit_or_push": false
+}
